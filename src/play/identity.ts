@@ -1,0 +1,10 @@
+export const GAME_NAME = "Hibiscus Rook";
+export const TAGLINE = "Take White against the quad’s chess regular under the evening lamp.";
+export const PLACE = "Student union · Chess table";
+export const HOW = ["Select a White piece, then choose a highlighted square. Tab and Enter also work.","Castle by moving the king two squares. Choose a piece when a pawn reaches the far rank.","Checkmate wins. Repeating a position three times, fifty moves without a capture or pawn move, or stalemate draws."];
+export const SUBJECT = "Quad regular";
+export const SUBJECT_LABEL = "Chess rival";
+export const GAME_ID: string = "chess";
+export const LEVELS = true;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
